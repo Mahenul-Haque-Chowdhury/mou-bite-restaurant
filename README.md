@@ -1,20 +1,38 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
-</div>
+# Mou Bite Restaurant
 
-# Run and deploy your AI Studio app
+A 24/7 authentic Bangladeshi roadside eatery providing warmth, comfort, and delicious food to travellers.
 
-This contains everything you need to run your app locally.
+## Features
 
-View your app in AI Studio: https://ai.studio/apps/temp/1
+- **24/7 Service**: Always open for hungry travellers.
+- **Menu**: Highlights of popular dishes.
+- **Reservation**: Simple form to book a table or contact.
+- **Services**: Including excellent lake view and comfortable seating.
 
-## Run Locally
+## Tech Stack
 
-**Prerequisites:**  Node.js
+- **Next.js**: React framework for production.
+- **Tailwind CSS**: For styling.
+- **TypeScript**: For type safety.
+- **Lucide React**: For icons.
 
+## Getting Started
 
 1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+   ```bash
+   npm install
+   ```
+
+2. Run the development server:
+   ```bash
+   npm run dev
+   ```
+
+3. Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+
+## Learn More
+
+To learn more about Next.js, take a look at the following resources:
+
+- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
+- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
